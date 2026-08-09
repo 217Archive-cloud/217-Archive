@@ -404,8 +404,33 @@ where I can still
 come home to you?`,
 align: "left",
 style: "verse",
-}
+},
+{
+  id: "leaving-7",
+  title: "The Threads I Keep",
 
+  text: `I struggle to release your hold—
+Afraid the past will fade—
+Haunted by the thought of loss—
+A coward, some might say—
+
+Though you are gone, I grasp the threads
+Of moments we once shared—
+I cannot lose your memory—
+A burden I must bear.
+
+They say my poems are stronger now.
+Perhaps, because of pain—
+Each day—a deeper sorrow bleeds—
+In love—and friendship—vain—
+
+Perhaps—'tis loneliness that stings—
+And sharpens up my pen—
+Who knows, if pain has carved these lines—
+From heart—or dark abyss—`,
+  align: "left",
+  style: "verse",
+},
     ],
   },
 
