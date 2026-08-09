@@ -165,7 +165,7 @@ And be one—
 Forever and ever.`,
   align: "left",
   style: "verse",
-}
+},
       {
   id: "unsaid-4",
   title: "I Breathe You In",
