@@ -564,7 +564,7 @@ align: "left",
 style: "verse",
 },
 {
-id: "becoming-3",
+id: "becoming-4",
 title: "Stillness",
 
 text: `I am always on the move—
@@ -609,6 +609,32 @@ am far too scared
 to find out.`,
 align: "left",
 style: "verse",
+},
+      {
+  id: "unseen-1",
+  title: "Why Don't They See?",
+
+  text: `They see the smile—
+hear the Laughter—
+gather where the Light is kind.
+
+But when the Night leans in—
+when Thought becomes a storm—
+no Hand steadies mine,
+no Ear bends close.
+
+Why don’t they see the Hollow—
+the aching Pulse beneath the skin?
+Why must I fight the Shadows—
+alone—
+while the World sleeps?
+
+Why don’t they see it?—
+Why don’t they hear the silence between my words?
+Why must I stand alone—
+fighting a battle no one believes exists?`,
+  align: "left",
+  style: "verse",
 },
 
     ],
