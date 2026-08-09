@@ -611,6 +611,33 @@ align: "left",
 style: "verse",
 },
       {
+  id: "becoming-5",
+  title: "The Colours Linger",
+
+  text: `But who am I even
+without my funky clothes
+and coloured hair?
+
+If I washed away
+every shade I painted onto myself,
+and dress myself in a stranger’s skin—
+
+would I still know
+who’s staring back
+through the mirror?
+
+The colours linger
+even after I leave them behind
+
+like light
+caught in the corners
+of something
+that refuses
+to go dark.`,
+  align: "left",
+  style: "verse",
+},
+      {
   id: "unseen-1",
   title: "Why Don't They See?",
 
