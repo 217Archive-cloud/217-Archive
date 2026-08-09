@@ -750,6 +750,30 @@ And never come down.`,
 align: "left",
 style: "verse",
 },
+      {
+  id: "gentle-4",
+  title: "Puppet No More",
+
+  text: `I yearn to live by my decree—
+Within a cage, I feel confined—
+I merit freedom's open sky—
+From toxic thoughts, my mind unbinds.
+
+I'll act upon my heart's true call—
+I'll pen the truth, both bright and stark—
+Your thoughts won't be my cage at all—
+Do you presume I lack the spark?
+
+Afraid of what my wings might find—
+Suppressing gifts that lie within—
+Pointing to my faults, unkind—
+To make yourself feel whole again?
+
+Well, mark this moment—puppet no more—
+This girl will rise—and you'll be left behind.`,
+  align: "left",
+  style: "verse",
+},
 
     ],
   },
