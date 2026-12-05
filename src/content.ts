@@ -959,7 +959,6 @@ I will move on.
   align: "left",
   style: "verse",
 },
-       ],
       {
   id: "unseen-1",
   title: "Why Don't They See?",
