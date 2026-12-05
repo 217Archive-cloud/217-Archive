@@ -187,6 +187,74 @@ Our souls belong right here.`,
   align: "left",
   style: "verse",
 },
+      
+{
+  id: "unsaid-5",
+  title: "To Be Known",
+
+  text: `I crave — to be near someone —
+To be known — and still — be loved.
+To be held — as if I mattered —
+With hands that do not let go.
+
+I have not felt that tether —
+That hush between two hearts —
+I grew — a house of silence —
+With secrets in the dark.
+
+I long — for one companion —
+A soul to say — “you’re safe” —
+To tell me I may simply be —
+And not explain my face.
+
+I yearn — to be a promise —
+Not a shadow in the room —
+To be chosen — not endured —
+To bloom — and not presume.
+
+Perhaps I do not trust —
+For trust was never fed —
+But still — I ache for someone —
+Who sees — and loves — instead.`,
+  align: "left",
+  style: "verse",
+},
+{
+  id: "unsaid-6",
+  title: "Waking to Your Text – My Morning's Bliss",
+
+  text: `Waking to your Text - my Morning's Bliss,
+You brighten my World - like Sun's first Kiss -
+Goodnight - you whisper - my Dreams take Flight -
+In every Thought - you're my soft Light -
+Life - serene - a quiet Ecstasy -
+We met - it seems - as Fate's decree -
+My fellow Virgo - stars aligned -
+In your Presence - Joy refined -
+I hope - this Feeling - never fades -
+For you - I'd give - all my Days -`,
+  align: "left",
+  style: "verse",
+},
+{
+  id: "unsaid-7",
+  title: "Ray of Sunshine",
+
+  text: `Oh ray of sunshine, you grace my world,
+With golden curls in swirling whirl.
+Your eyes, brown as distant spheres,
+Draw me close, like stars that steer.
+Your smile, a refuge from life's storm,
+With your love, I feel safe and warm.
+Gladness fills each passing day,
+My love for you in every way.
+Oh ray, you illuminate my world,
+A source of calm, a treasure so rare.
+With you, life's tumult gently fades,
+In your smile, my quietude pervades.`,
+  align: "left",
+  style: "verse",
+},
 ],
 },
   {
