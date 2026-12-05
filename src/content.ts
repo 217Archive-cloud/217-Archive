@@ -1123,6 +1123,109 @@ This girl will rise—and you'll be left behind.`,
   style: "verse",
 },
 
+{
+  id: "gentle-5",
+  title: "Born in a Cage",
+
+  text: `Born in a cage of "don'ts" and "can'ts,"
+
+Every breath a rebellion, every step defiance.
+
+"Don't wear that—it's too tight, too short,"
+
+As if my skin offends.
+
+"Don't go there—it's not safe,"
+
+As if freedom has a curfew.
+
+"Don't say that—it's not appropriate,"
+
+As if my voice is a weapon.
+
+"Don't sit like this, don't eat like that,"
+
+As if my existence must apologize.
+
+"Don't walk like this—don't breathe,"
+
+As if my lungs betray my gender.
+
+Blame me for being born a girl,
+
+But watch me break every rule.
+
+I refuse your shackles, your chains of fear,
+
+In every heartbeat, rebellion draws near.`,
+  align: "left",
+  style: "verse",
+},
+{
+  id: "gentle-6",
+  title: "Do Not Wear That Dress",
+
+  text: `They tell me, "Do not wear that dress —
+It clings too close, too short" 
+As if my fabric choice confines
+The worth of my own heart.
+
+"Do not venture there alone —
+The night is not for you" 
+As if the stars and moonlight shun
+A girl’s courageous view.
+
+"Do not speak those words aloud —
+They’re not for ears to hear" 
+As if my thoughts must silence keep
+To placate their own fear.
+
+"Do not sit or eat like this —
+Do not, do not, do not" 
+As if my presence must conform
+To rules I’ve never sought.
+
+Blame me for the girl I am,
+But I will not concede,
+I’ll wear, I’ll speak, I’ll walk my path —
+Defiant, bold, and freed.`,
+  align: "left",
+  style: "verse",
+},
+{
+  id: "gentle-7",
+  title: "Why Can't You Love Me for Being Me?",
+
+  text: `Why can't you love me for being me? Why must I conform to win your praise? Why can't you respect my decisions? Why can't you value my independent ways?
+Why can't I exist as I am? Why does my presence bring you disgrace? Why do you hide me from the light? Am I a disappointment, a lost case?
+Why must I change to earn your respect? Why can't your love let me stand erect?`,
+  align: "left",
+  style: "verse",
+},
+{
+  id: "gentle-8",
+  title: "Judged by Those Who Claim My Blood",
+
+  text: `Judged by those who claim my blood,
+While strangers offer what you could—
+Love without shame, without demand,
+Yet you, my own, can’t understand.
+
+What poison seeps into your mind?
+What makes you scorn what’s truly mine?
+No matter how I bow or break,
+Your pride, it hungers, never sates.
+
+My hair, my skin, my every move—
+A mirror where you can’t approve.
+What have I done? Why do you wound?
+But no, I’ll never bend or swoon.
+
+Keep your gaze—I'll walk away.
+In their fire, I will not stay.`,
+  align: "left",
+  style: "verse",
+},
     ],
   },
 ];
