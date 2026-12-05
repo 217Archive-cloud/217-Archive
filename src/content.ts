@@ -499,6 +499,119 @@ From heart—or dark abyss—`,
   align: "left",
   style: "verse",
 },
+      
+{
+  id: "leaving-8",
+  title: "What a Tragedy",
+
+  text: `What a tragedy  that we must part — one day —
+Though my Heart protests , Life has its cruel Way.
+The Dream will crumble — as soft as Dust —
+And Love will scatter — as all Winds must.
+
+There’ll be no marker for where we stood,
+No witness to the ache or the good.
+No eyes — to read the love I bore —
+No mark upon the world to say,
+Here— once, two souls met in silence —
+And loved beyond the telling.
+
+Or how I broke — when you closed the door.`,
+  align: "left",
+  style: "verse",
+},
+{
+  id: "leaving-9",
+  title: "No Sound Will Hold the Weight",
+
+  text: `No sound will hold the weight I knew —
+When loving you undid me too.
+
+The Love — the Light — the quiet Pain —
+Will vanish — softly — like Summer Rain.
+
+No one will know how deep it went,
+How I bent beneath the weight of you.
+
+No one will see what it cost to stay,
+Or what it breaks in me to leave.
+
+The love, the light, the tender ache —
+Will drift into the folds of time,
+
+And I will vanish with it, quiet as a sigh.
+And Time — unfeeling — will forget —
+But I, my Dear — will not. Not yet.— Not Ever.`,
+  align: "left",
+  style: "verse",
+},
+{
+  id: "leaving-10",
+  title: "Will I Ever Forget You?",
+
+  text: `Will I ever forget you,
+when I see you in every beautiful face,
+when I look for you in every stranger,
+when your feeling appears in everything I touch,
+in every road I walk?
+
+This heart is broken.
+It repeats the same hours, the scenes,
+It is so broken it has forgotten how to leave,
+how to step forward and how to move on.
+
+I know this is wrong,
+How can it be right
+to love another
+and still carry you inside me?
+
+I tell myself: I have moved on.
+I tell myself: I have forgotten.
+But is forgetting you so easy?
+
+Was my love so weak?
+My mind tells me to hate you.
+I try.
+And I do hate you—
+not for leaving,
+but for not being here right now.
+
+I know that one day
+we will be soil,
+and no one will know our story.
+But even when the body turns to dust,
+even if only one thin thread of the heart remains,
+it will remember.
+
+I will remember.
+
+I will not forget.`,
+  align: "left",
+  style: "verse",
+},
+{
+  id: "leaving-11",
+  title: "A Flame of Red",
+
+  text: `She was a flame of red—
+and I, a hush of blue.
+She burned like Summer fields,
+while I was Winter’s view.
+She carried warmth in her palms,
+I held the cold in mine—
+Yet opposites, in silence,
+made our moments last.
+The days have wandered on—
+but I have kept her near;
+I wear her red upon my hair,
+so she is always here.
+Her memory lingers,  
+like heat after flame.  
+Not bright, but lasting,  
+Settled deep within.`,
+  align: "left",
+  style: "verse",
+},
     ],
   },
 
