@@ -818,6 +818,159 @@ to go dark.`,
   align: "left",
   style: "verse",
 },
+      
+{
+  id: "becoming-6",
+  title: "Perhaps I Came This Way",
+
+  text: `Perhaps I came this way ,
+
+Not shaped by pain or fall ,
+
+Not carved by how the world went on,
+
+No reason, none at all.
+
+I looked for things to blame ,
+
+The people, or the days ,
+
+But maybe I was different
+
+Before I learned their ways.
+
+No wound to mark the moment ,
+
+No sharp or sudden turn ,
+
+Just something always missing
+
+In places others learn.
+
+So now I stop the questions ,
+
+The reaching back to why ,
+
+Perhaps I came this way ,
+
+And that is still the reply.`,
+  align: "left",
+  style: "verse",
+},
+{
+  id: "becoming-7",
+  title: "An Introverted, Quiet Girl",
+
+  text: `An introverted, quiet girl— 
+
+They think she’s a puzzle, half untold.
+With headphones pulled across her head,
+She walks past, avoiding every eye.
+
+They say she hasn’t much to think,
+They say her silence proves it so.
+But galaxies turn inside her mind,
+thoughts like comets, poems burning.
+
+She tried to speak, but no one heard.
+Her words grew tired, and faded away.
+She stopped the knocking on closed doors
+and chose her solitude instead.
+
+She does not hunger for their gaze,
+Nor for a stage, nor borrowed light.
+Her kingdom lives within herself,
+And that, to her, is infinite might.`,
+  align: "left",
+  style: "verse",
+},
+{
+  id: "becoming-8",
+  title: "The Small Light",
+
+  text: `I once carried a small light
+in my pocket.
+It did not burn.
+It only waited.
+
+Somewhere between
+closed doors
+and borrowed courage,
+it grew tired of me.
+
+I kept trading skies
+for roofs.
+Kept choosing clocks
+over clouds.
+
+I told myself
+this was wisdom.
+This was growing.
+
+But the light began
+to dim.
+
+Now I wake to mornings
+that know my name
+but not my dreams.
+
+The roads I walk
+do not ask
+what I wanted.
+They only ask
+how fast.`,
+  align: "left",
+  style: "verse",
+},
+{
+  id: "becoming-9",
+  title: "There Was a Dream Once",
+
+  text: `There was a dream once,
+Now it is lost.
+
+I look back
+At how far I have come from it,
+And wonder
+When I started walking away.
+
+The choices I made
+Pulled me from what I always wanted,
+Slowly,
+Without me knowing.
+
+Going back
+Is never an option.
+
+It was taken by this unfair world,
+Lost in its noise,
+Lost in its rush,
+Lost in hurry.
+
+I tell myself—
+This is how it is.
+This is how life works.
+You do not always get
+What you hoped for.
+
+I repeat it
+until it sounds true.
+
+But this heart—
+My heart—
+Does not understand.
+
+Oh well.
+
+All shall be fine.
+All shall be done.
+It is life.
+
+I will move on.
+(Or so I say.)`,
+  align: "left",
+  style: "verse",
+},
       {
   id: "unseen-1",
   title: "Why Don't They See?",
