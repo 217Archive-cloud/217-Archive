@@ -824,35 +824,23 @@ to go dark.`,
   title: "Perhaps I Came This Way",
 
   text: `Perhaps I came this way ,
-
 Not shaped by pain or fall ,
-
 Not carved by how the world went on,
-
 No reason, none at all.
 
 I looked for things to blame ,
-
 The people, or the days ,
-
 But maybe I was different
-
 Before I learned their ways.
 
 No wound to mark the moment ,
-
 No sharp or sudden turn ,
-
 Just something always missing
-
 In places others learn.
 
 So now I stop the questions ,
-
 The reaching back to why ,
-
 Perhaps I came this way ,
-
 And that is still the reply.`,
   align: "left",
   style: "verse",
@@ -971,6 +959,7 @@ I will move on.
   align: "left",
   style: "verse",
 },
+       ],
       {
   id: "unseen-1",
   title: "Why Don't They See?",
