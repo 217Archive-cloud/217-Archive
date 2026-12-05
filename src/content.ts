@@ -1128,35 +1128,26 @@ This girl will rise—and you'll be left behind.`,
   title: "Born in a Cage",
 
   text: `Born in a cage of "don'ts" and "can'ts,"
-
 Every breath a rebellion, every step defiance.
-
 "Don't wear that—it's too tight, too short,"
-
 As if my skin offends.
 
 "Don't go there—it's not safe,"
-
 As if freedom has a curfew.
 
 "Don't say that—it's not appropriate,"
-
 As if my voice is a weapon.
 
 "Don't sit like this, don't eat like that,"
-
 As if my existence must apologize.
 
 "Don't walk like this—don't breathe,"
-
 As if my lungs betray my gender.
 
 Blame me for being born a girl,
-
 But watch me break every rule.
 
 I refuse your shackles, your chains of fear,
-
 In every heartbeat, rebellion draws near.`,
   align: "left",
   style: "verse",
