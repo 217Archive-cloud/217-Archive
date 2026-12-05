@@ -986,7 +986,6 @@ fighting a battle no one believes exists?`,
   align: "left",
   style: "verse",
 },
-
     ],
   },
 
